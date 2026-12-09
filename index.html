@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Натяжные потолки за 1 день от 350 ₽/м² | Бесплатный замер</title>
+    <meta name="description"
+        content="Установка натяжных потолков за 1 день. Матовые, глянцевые, сатиновые, тканевые. Цена от 350 ₽/м². Вызвать замерщика бесплатно. Гарантия на полотно и швы.">
+    <meta name="keywords"
+        content="натяжные потолки, установка потолков, матовый потолок, глянцевый потолок, потолок с подсветкой, бесплатный замер, натяжные потолки цена">
+    <meta property="og:title" content="Натяжные потолки за 1 день от 350 ₽/м²">
+    <meta property="og:description"
+        content="Бесплатный выезд замерщика. Установка светильников, обход труб, уборка после монтажа.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Шапка (Header) - Sticky + Адаптив -->
+    <header class="header" id="header">
+        <div class="header__top">
+            <div class="container header__container">
+                <a href="#" class="header__logo">
+                    <span class="header__logo-icon">N</span>
+                    <span class="header__logo-text">НАШИ<br>ПОТОЛКИ</span>
+                </a>
+
+                <div class="header__contacts">
+                    <div class="header__info">
+                        <span>📍 г. Москва, ул. Строителей, 15</span>
+                        <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                        <span>🕒 Пн-Вс: 09:00 - 20:00</span>
+                    </div>
+
+
+                    <!-- Бургер для мобильных -->
+                    <button class="header__burger" id="burger" aria-label="Меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Навигация (Sticky) -->
+        <nav class="header__nav" id="main-nav">
+            <div class="container header__nav-container">
+                <a href="#" class="header__nav-link active">Главная</a>
+                <a href="#types" class="header__nav-link">Виды потолков</a>
+                <a href="#calc" class="header__nav-link">Калькулятор</a>
+                <a href="#portfolio" class="header__nav-link">Портфолио</a>
+                <a href="#reviews" class="header__nav-link">Отзывы</a>
+                <a href="#hero" class="header__nav-link">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero (Первый экран: текст слева, форма справа) -->
+    <section class="hero" id="hero">
+        <div class="hero__bg"></div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Натяжные потолки под ключ за 1 день</h1>
+                <p class="hero__subtitle">Устанавливаем матовые, глянцевые и тканевые потолки. Работаем с любыми
+                    объектами. Уборка после монтажа, гарантия на полотно и швы.</p>
+                <div class="hero__actions">
+                    <button class="btn btn--outline btn--large js-scroll-to" data-target="#calc">Рассчитать
+                        стоимость</button>
+                </div>
+            </div>
+
+            <!-- Форма заявки в Hero -->
+            <div class="hero__form" id="hero-form">
+                <form class="form fade-in" id="lead-form">
+                    <h2 class="form__title">Закажите замер сейчас</h2>
+                    <p class="form__subtitle">Заполните форму — перезвоним в течение 15 минут и рассчитаем стоимость.
+                    </p>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="form-name">Имя</label>
+                            <input type="text" id="form-name" name="name" class="form__input" required
+                                placeholder="Иван">
+                        </div>
+                        <div class="form__group">
+                            <label for="form-phone">Телефон</label>
+                            <input type="tel" id="form-phone" name="phone" class="form__input" required
+                                placeholder="+7 (___) ___-__-__">
+                        </div>
+                    </div>
+                    <div class="form__group">
+                        <label for="form-type">Тип потолка</label>
+                        <select id="form-type" name="type" class="form__select">
+                            <option value="Матовый">Матовый</option>
+                            <option value="Глянцевый">Глянцевый</option>
+                            <option value="Сатиновый">Сатиновый</option>
+                            <option value="Тканевый">Тканевый</option>
+                            <option value="С подсветкой">С подсветкой</option>
+                        </select>
+                    </div>
+                    <label class="form__checkbox">
+                        <input type="checkbox" required>
+                        <span>Я согласен на обработку персональных данных</span>
+                    </label>
+                    <button type="submit" class="btn btn--primary">Отправить</button>
+                    <p class="form__success" id="form-success" style="display: none;">Спасибо! Мы перезвоним вам в
+                        течение 15 минут.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section__title">О компании «Наши Потолки»</h2>
+            <p class="about__text">Мы — команда профессионалов с опытом работы более 10 лет. За это время мы установили
+                тысячи натяжных потолков в Москве и области. Мы используем только качественные материалы от проверенных
+                производителей. Наша цель — сделать ваш дом уютнее и красивее. Мы ценим ваше время, поэтому работаем
+                быстро и чисто.</p>
+        </div>
+    </section>
+
+    <!-- Шаги -->
+    <section class="steps section" id="steps">
+        <div class="container">
+            <h2 class="section__title">Как будет выглядеть сотрудничество</h2>
+            <div class="steps__grid">
+                <div class="step fade-in">
+                    <div class="step__icon">📞</div>
+                    <h3 class="step__title">ЗАЯВКА</h3>
+                    <p class="step__desc">Звоните: <a href="tel:+74951234567">+7 (495) 123-45-67</a> или оставьте заявку
+                        на сайте</p>
+                    <button class="btn btn--outline js-scroll-to" data-target="#hero-form">Оставить заявку</button>
+                </div>
+                <div class="step fade-in">
+                    <div class="step__icon">📏</div>
+                    <h3 class="step__title">ЗАМЕР</h3>
+                    <p class="step__desc">К вам выезжает наш замерщик. Он бесплатно рассчитает стоимость и сроки.</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step__icon">📝</div>
+                    <h3 class="step__title">ДОГОВОР</h3>
+                    <p class="step__desc">Фиксируем стоимость и сроки в договоре. Вы вносите предоплату.</p>
+                </div>
+                <div class="step fade-in">
+                    <div class="step__icon">🔧</div>
+                    <h3 class="step__title">МОНТАЖ</h3>
+                    <p class="step__desc">Приезжает бригада и устанавливает потолок за 1 день. Уборка включена.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Почему выбирают нас -->
+    <section class="why section" id="why">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            <div class="why__grid">
+                <div class="why__card fade-in">
+                    <div class="why__icon">📊</div>
+                    <h3>Расчет онлайн заказа</h3>
+                    <p>Заполните форму на сайте, и мы свяжемся с вами в течение часа.</p>
+                </div>
+                <div class="why__card fade-in">
+                    <div class="why__icon">⏱️</div>
+                    <h3>Гибкие сроки</h3>
+                    <p>Изготовление и монтаж занимает от 1 дня. Работаем без выходных.</p>
+                </div>
+                <div class="why__card fade-in">
+                    <div class="why__icon">🏭</div>
+                    <h3>Круг поставщиков</h3>
+                    <p>Работаем с лучшими производителями, что гарантирует качество и низкие цены.</p>
+                </div>
+                <div class="why__card fade-in">
+                    <div class="why__icon">💰</div>
+                    <h3>Низкие цены</h3>
+                    <p>По-настоящему низкие цены на рынке натяжных потолков.</p>
+                </div>
+                <div class="why__card fade-in">
+                    <div class="why__icon">📦</div>
+                    <h3>Крупный ассортимент</h3>
+                    <p>У нас действительно огромный выбор полотен и цветов на любой вкус.</p>
+                </div>
+                <div class="why__card fade-in">
+                    <div class="why__icon">📞</div>
+                    <h3>Подробная консультация</h3>
+                    <p>Мы всегда на связи и готовы ответить на любые вопросы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Что мы делаем (Виды потолков) -->
+    <section class="types section" id="types">
+        <div class="container">
+            <h2 class="section__title">Что мы производим?</h2>
+            <p class="section__subtitle">Наша основная специализация — это изготовление и монтаж натяжных потолков.
+                Выберите категорию ниже, чтобы получить информацию о сроках и ценах.</p>
+
+            <div class="types__grid">
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/c1.jpg" alt="Матовый натяжной потолок" loading="lazy">
+                    </div>
+                    <h3 class="card__title">Матовые</h3>
+                    <p class="card__price">от 350 ₽/м²</p>
+                    <p class="card__desc">Классический вид, не бликует, идеально ровная поверхность.</p>
+                    <button class="btn btn--outline js-cta" data-type="Матовый">Заказать</button>
+                </div>
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/с2.jpg" alt="Глянцевый натяжной потолок" loading="lazy">
+                    </div>
+                    <h3 class="card__title">Глянцевые</h3>
+                    <p class="card__price">от 450 ₽/м²</p>
+                    <p class="card__desc">Визуально увеличивают пространство, отражают свет.</p>
+                    <button class="btn btn--outline js-cta" data-type="Глянцевый">Заказать</button>
+                </div>
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/с3.jpg" alt="Сатиновый натяжной потолок" loading="lazy">
+                    </div>
+                    <h3 class="card__title">Сатиновые</h3>
+                    <p class="card__price">от 400 ₽/м²</p>
+                    <p class="card__desc">Мягкий перламутровый блеск, приятная текстура.</p>
+                    <button class="btn btn--outline js-cta" data-type="Сатиновый">Заказать</button>
+                </div>
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/с4.png" alt="Тканевый натяжной потолок" loading="lazy">
+                    </div>
+                    <h3 class="card__title">Тканевые</h3>
+                    <p class="card__price">от 1200 ₽/м²</p>
+                    <p class="card__desc">Экологичный материал, дышащая структура.</p>
+                    <button class="btn btn--outline js-cta" data-type="Тканевый">Заказать</button>
+                </div>
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/с5.jpg" alt="Натяжной потолок с подсветкой" loading="lazy">
+                    </div>
+                    <h3 class="card__title">С подсветкой</h3>
+                    <p class="card__price">от 1500 ₽/м²</p>
+                    <p class="card__desc">Современные световые линии и треки.</p>
+                    <button class="btn btn--outline js-cta" data-type="С подсветкой">Заказать</button>
+                </div>
+                <div class="card fade-in">
+                    <div class="card__img">
+                        <img src="./assets/images/с6.jpg" alt="Установка светильников" loading="lazy">
+                    </div>
+                    <h3 class="card__title">Светильники</h3>
+                    <p class="card__price">от 300 ₽/шт</p>
+                    <p class="card__desc">Установка точечных светильников и люстр.</p>
+                    <button class="btn btn--outline js-cta" data-type="Светильники">Заказать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="calc section" id="calc">
+        <div class="container">
+            <h2 class="section__title">Рассчитайте стоимость</h2>
+            <div class="calc__box fade-in">
+                <div class="calc__field">
+                    <label for="calc-area">Площадь (м²)</label>
+                    <input type="number" id="calc-area" class="calc__input" min="1" value="20">
+                </div>
+                <div class="calc__field">
+                    <label for="calc-type">Тип полотна</label>
+                    <select id="calc-type" class="calc__select">
+                        <option value="350">Матовый (350 ₽)</option>
+                        <option value="450">Глянцевый (450 ₽)</option>
+                        <option value="400">Сатиновый (400 ₽)</option>
+                        <option value="1200">Тканевый (1200 ₽)</option>
+                        <option value="1500">С подсветкой (1500 ₽)</option>
+                    </select>
+                </div>
+                <div class="calc__field">
+                    <label for="calc-corners">Кол-во углов (шт)</label>
+                    <input type="number" id="calc-corners" class="calc__input" min="0" value="4">
+                </div>
+                <div class="calc__field">
+                    <label for="calc-lights">Кол-во светильников (шт)</label>
+                    <input type="number" id="calc-lights" class="calc__input" min="0" value="4">
+                </div>
+
+                <div class="calc__result">
+                    <span>Ориентировочная стоимость:</span>
+                    <strong id="calc-total">0 ₽</strong>
+                </div>
+                <button class="btn btn--primary js-calc-cta">Узнать точную цену</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <h2 class="section__title">Отзывы о компании</h2>
+            <div class="reviews__grid">
+                <div class="review fade-in">
+                    <div class="review__header">
+                        <div class="review__avatar">А</div>
+                        <div>
+                            <p class="review__name">Анна</p>
+                            <p class="review__date">12.10.2023</p>
+                        </div>
+                    </div>
+                    <div class="review__stars">★★★★★</div>
+                    <p class="review__text">«Заказывали глянцевый потолок на кухню. Сделали быстро, за 1 день. Очень
+                        довольны результатом!»</p>
+                </div>
+                <div class="review fade-in">
+                    <div class="review__header">
+                        <div class="review__avatar">И</div>
+                        <div>
+                            <p class="review__name">Игорь</p>
+                            <p class="review__date">05.11.2023</p>
+                        </div>
+                    </div>
+                    <div class="review__stars">★★★★★</div>
+                    <p class="review__text">«Отличная работа. Профессиональные монтажники. Всё сделали аккуратно, убрали
+                        за собой.»</p>
+                </div>
+                <div class="review fade-in">
+                    <div class="review__header">
+                        <div class="review__avatar">Е</div>
+                        <div>
+                            <p class="review__name">Елена</p>
+                            <p class="review__date">20.11.2023</p>
+                        </div>
+                    </div>
+                    <div class="review__stars">★★★★★</div>
+                    <p class="review__text">«Понравился подход. Замерщик приехал в удобное время, всё подробно
+                        рассказал. Рекомендую!»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col">
+                <a href="#" class="footer__logo">
+                    <span class="header__logo-icon">N</span>
+                    <span class="header__logo-text">НАШИ<br>ПОТОЛКИ</span>
+                </a>
+            </div>
+            <div class="footer__col">
+                <a href="#types" class="footer__link">Виды потолков</a>
+                <a href="#calc" class="footer__link">Калькулятор</a>
+                <a href="#portfolio" class="footer__link">Портфолио</a>
+            </div>
+            <div class="footer__col">
+                <a href="#reviews" class="footer__link">Отзывы</a>
+                <a href="#about" class="footer__link">О компании</a>
+                <a href="#hero" class="footer__link">Контакты</a>
+            </div>
+            <div class="footer__col footer__col--social">
+                <div class="footer__socials">
+                    <a href="#" class="footer__social-btn">VK</a>
+                    <a href="#" class="footer__social-btn">WA</a>
+                </div>
+
+            </div>
+            <div class="footer__col footer__col--info">
+                <p>📍 г. Москва, ул. Строителей, 15</p>
+                <a href="tel:+74951234567" class="footer__link">+7 (495) 123-45-67</a>
+                <p>info@nashi-potolki.ru</p>
+                <p>Пн-Вс: 09:00 - 20:00</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scroll-top" aria-label="Наверх">&#8593;</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
